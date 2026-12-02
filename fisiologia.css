@@ -147,3 +147,31 @@
   accent-color: #16a34a;
   cursor: pointer;
 }
+
+/* Vídeo resumen en las páginas de parcial */
+.video-resumen {
+  margin: 1.5rem 0 2rem;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 24px rgba(161, 29, 75, 0.18);
+}
+.video-resumen h2 {
+  margin: 0 0 0.75rem;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 600;
+  color: var(--rosa-oscuro);
+  font-size: 1.3rem;
+}
+.video-resumen video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  background: #fde4ec;
+}
+.video-resumen p {
+  margin: 0.6rem 0 0;
+  color: var(--ciruela);
+  font-size: 0.95rem;
+}
